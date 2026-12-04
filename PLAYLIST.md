@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-03 10:10 UTC`
+> Last synced: `2026-12-04 10:14 UTC`
 
-## sxdcrt (226 tracks)
+## sxdcrt (227 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -232,3 +232,4 @@
 | 224 | Nirvana | Breed | Nevermind (Remastered) | [Spotify](https://open.spotify.com/track/3PyPpABRA2bTGhNwPd66H6) |
 | 225 | Pulp | P.T.A. - Parent Teacher Association | Different Class / Deluxe Edition | [Spotify](https://open.spotify.com/track/57YcRRGmZ46dzumd4hUPYQ) |
 | 226 | Pulp | We Can Dance Again - demo previously unreleased | Different Class / Deluxe Edition | [Spotify](https://open.spotify.com/track/4WJvG0BrTn1r0beWlDz0X7) |
+| 227 | The Cure | Close To Me | The Head On The Door (Remastered) | [Spotify](https://open.spotify.com/track/4xiyq1iRdsxuU1BPUJ490Z) |

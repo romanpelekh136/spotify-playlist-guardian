@@ -2262,6 +2262,16 @@
           "album": "Different Class / Deluxe Edition",
           "added_at": "2026-12-02T23:18:16Z",
           "url": "https://open.spotify.com/track/4WJvG0BrTn1r0beWlDz0X7"
+        },
+        {
+          "key": "4xiyq1iRdsxuU1BPUJ490Z",
+          "id": "4xiyq1iRdsxuU1BPUJ490Z",
+          "uri": "spotify:track:4xiyq1iRdsxuU1BPUJ490Z",
+          "name": "Close To Me",
+          "artists": "The Cure",
+          "album": "The Head On The Door (Remastered)",
+          "added_at": "2026-12-04T01:40:32Z",
+          "url": "https://open.spotify.com/track/4xiyq1iRdsxuU1BPUJ490Z"
         }
       ]
     }
