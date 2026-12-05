@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-04 10:14 UTC`
+> Last synced: `2026-12-05 17:08 UTC`
 
-## sxdcrt (227 tracks)
+## sxdcrt (228 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -233,3 +233,4 @@
 | 225 | Pulp | P.T.A. - Parent Teacher Association | Different Class / Deluxe Edition | [Spotify](https://open.spotify.com/track/57YcRRGmZ46dzumd4hUPYQ) |
 | 226 | Pulp | We Can Dance Again - demo previously unreleased | Different Class / Deluxe Edition | [Spotify](https://open.spotify.com/track/4WJvG0BrTn1r0beWlDz0X7) |
 | 227 | The Cure | Close To Me | The Head On The Door (Remastered) | [Spotify](https://open.spotify.com/track/4xiyq1iRdsxuU1BPUJ490Z) |
+| 228 | The Cure | Inbetween Days | The Head On The Door | [Spotify](https://open.spotify.com/track/4CRpOsjhvgxjF7rQufmyZ1) |
