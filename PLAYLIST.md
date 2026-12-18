@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-06 01:39 UTC`
+> Last synced: `2026-12-18 14:58 UTC`
 
-## sxdcrt (229 tracks)
+## sxdcrt (230 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -235,3 +235,4 @@
 | 227 | The Cure | Close To Me | The Head On The Door (Remastered) | [Spotify](https://open.spotify.com/track/4xiyq1iRdsxuU1BPUJ490Z) |
 | 228 | The Cure | Inbetween Days | The Head On The Door | [Spotify](https://open.spotify.com/track/4CRpOsjhvgxjF7rQufmyZ1) |
 | 229 | passengerprincess | DOG SHOW | PUPPYLUV!!! | [Spotify](https://open.spotify.com/track/1UXoz4ZN0RxWmsNnh3Wd46) |
+| 230 | Squeeze | Up The Junction | Cool For Cats | [Spotify](https://open.spotify.com/track/1zU0kAJdEPyRs4x5gkQQER) |
