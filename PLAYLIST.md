@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-18 14:58 UTC`
+> Last synced: `2026-12-20 14:27 UTC`
 
-## sxdcrt (230 tracks)
+## sxdcrt (231 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -236,3 +236,4 @@
 | 228 | The Cure | Inbetween Days | The Head On The Door | [Spotify](https://open.spotify.com/track/4CRpOsjhvgxjF7rQufmyZ1) |
 | 229 | passengerprincess | DOG SHOW | PUPPYLUV!!! | [Spotify](https://open.spotify.com/track/1UXoz4ZN0RxWmsNnh3Wd46) |
 | 230 | Squeeze | Up The Junction | Cool For Cats | [Spotify](https://open.spotify.com/track/1zU0kAJdEPyRs4x5gkQQER) |
+| 231 | Black Country, New Road | The Place Where He Inserted the Blade | Ants From Up There | [Spotify](https://open.spotify.com/track/3k2kIiJqUiIP49iUcOLpWT) |
