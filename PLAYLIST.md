@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-20 23:28 UTC`
+> Last synced: `2026-12-21 17:51 UTC`
 
-## sxdcrt (232 tracks)
+## sxdcrt (233 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -238,3 +238,4 @@
 | 230 | Squeeze | Up The Junction | Cool For Cats | [Spotify](https://open.spotify.com/track/1zU0kAJdEPyRs4x5gkQQER) |
 | 231 | Black Country, New Road | The Place Where He Inserted the Blade | Ants From Up There | [Spotify](https://open.spotify.com/track/3k2kIiJqUiIP49iUcOLpWT) |
 | 232 | Blur | Top Man - 2012 Remaster | The Great Escape | [Spotify](https://open.spotify.com/track/5vpy4y1gNneK9jAsqirJBg) |
+| 233 | Blur | Chemical World - 2012 Remaster | Modern Life Is Rubbish | [Spotify](https://open.spotify.com/track/1JVsEciUZKtji9oAC9LMz1) |
