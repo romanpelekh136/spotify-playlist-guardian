@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-25 15:40 UTC`
+> Last synced: `2026-12-25 23:55 UTC`
 
-## sxdcrt (233 tracks)
+## sxdcrt (235 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -239,3 +239,5 @@
 | 231 | Black Country, New Road | The Place Where He Inserted the Blade | Ants From Up There | [Spotify](https://open.spotify.com/track/3k2kIiJqUiIP49iUcOLpWT) |
 | 232 | Blur | Top Man - 2012 Remaster | The Great Escape | [Spotify](https://open.spotify.com/track/5vpy4y1gNneK9jAsqirJBg) |
 | 233 | Blur | Chemical World - Reworked; 2012 Remaster | Modern Life Is Rubbish (Special Edition) | [Spotify](https://open.spotify.com/track/2ysK71L2KkLG64KNd5QmfM) |
+| 234 | The Bluetones | Slight Return | Expecting To Fly | [Spotify](https://open.spotify.com/track/3SyPTIK2xO4UhlpmKPsnK6) |
+| 235 | Blur | M.O.R. - 2012 Remaster | Blur | [Spotify](https://open.spotify.com/track/1tJ0LT7qhiAYSXmPDkMm7s) |
