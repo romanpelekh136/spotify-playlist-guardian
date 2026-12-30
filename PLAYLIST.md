@@ -1,8 +1,8 @@
 # Playlist Snapshot
 
-> Last synced: `2026-12-25 23:55 UTC`
+> Last synced: `2026-12-30 01:18 UTC`
 
-## sxdcrt (235 tracks)
+## sxdcrt (236 tracks)
 
 | # | Artist | Track | Album | Link |
 |---:|---|---|---|---|
@@ -241,3 +241,4 @@
 | 233 | Blur | Chemical World - Reworked; 2012 Remaster | Modern Life Is Rubbish (Special Edition) | [Spotify](https://open.spotify.com/track/2ysK71L2KkLG64KNd5QmfM) |
 | 234 | The Bluetones | Slight Return | Expecting To Fly | [Spotify](https://open.spotify.com/track/3SyPTIK2xO4UhlpmKPsnK6) |
 | 235 | Blur | M.O.R. - 2012 Remaster | Blur | [Spotify](https://open.spotify.com/track/1tJ0LT7qhiAYSXmPDkMm7s) |
+| 236 | Weezer | No One Else - 2024 Remaster | Weezer (2024 Remaster) | [Spotify](https://open.spotify.com/track/2Oe7MD4LSrvxbhZhSXEisg) |
