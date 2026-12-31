@@ -13,3 +13,4 @@ Log of tracks detected as removed from monitored playlists.
 | 2026-11-21 16:06 UTC | sxdcrt | The Strokes | Brooklyn Bridge To Chorus | [Open in Spotify](https://open.spotify.com/track/2mDYYGaGd9uXKkK2YhDA3i) |
 | 2026-11-21 16:06 UTC | sxdcrt | The Strokes | I Can't Win | [Open in Spotify](https://open.spotify.com/track/7eX5SypK35V8Y9d9pS6rWy) |
 | 2026-12-25 15:40 UTC | sxdcrt | Blur | Chemical World - 2012 Remaster | [Open in Spotify](https://open.spotify.com/track/1JVsEciUZKtji9oAC9LMz1) |
+| 2026-12-31 00:59 UTC | sxdcrt | The Strokes | Last Nite | [Open in Spotify](https://open.spotify.com/track/7kzKAuUzOITUauHAhoMoxA) |
